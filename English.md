@@ -52,6 +52,12 @@ Occasionally, launching a non-YouTube stream or loading the YouTube Player may t
 
 ---
 
+## 🎨 Credits
+
+- **Logo Design:** zManuReal_
+
+---
+
 ## 📄 Disclaimer
 
 * **Disclaimer:** CreaTV is an unofficial client and is not affiliated, associated, authorized, endorsed by, or in any way officially connected with Twitch, Kick, TikTok, YouTube, or Google.
