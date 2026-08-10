@@ -51,6 +51,11 @@ Parfois, lors du lancement d'une vidéo YouTube ou d'un flux d'une autre platefo
 - Sur les versions Android 4.1 à 4.4 (Jelly Bean / KitKat), des **ralentissements (lag) ou des bugs** peuvent survenir lors de la lecture sur YouTube Live. Cela est dû à l'API iframe de YouTube qui n'est pas optimisée pour la version obsolète du Webview de ces systèmes.
 
 ---
+## 🎨 Crédits
+
+- **Design du logo :** zManuReal_
+
+---
 
 ## 📄 Avertissement et Mentions Légales
 
