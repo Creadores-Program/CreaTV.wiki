@@ -54,7 +54,7 @@ A volte, all'avvio di un video di YouTube o di uno stream di altre piattaforme, 
 
 ## 🎨 Crediti
 
-- **Design del logo:** [ManuReal_
+- **Design del logo:** ManuReal_
 
 ---
 
