@@ -52,6 +52,12 @@ A volte, all'avvio di un video di YouTube o di uno stream di altre piattaforme, 
 
 ---
 
+## 🎨 Crediti
+
+- **Design del logo:** [ManuReal_
+
+---
+
 ## 📄 Note Legali e Esclusione di Responsabilità
 
 * **Disclaimer:** CreaTV è un client non ufficiale e non è affiliato, sponsorizzato, approvato o collegato in alcun modo a Twitch, Kick, TikTok, YouTube o Google.
