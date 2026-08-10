@@ -52,6 +52,12 @@ Atualmente, o chat ao vivo é **suportado apenas para a Twitch**.
 
 ---
 
+## 🎨 Créditos
+
+- **Design do logotipo:** zManuReal_
+
+---
+
 ## 📄 Isenção de Responsabilidade
 
 * **Aviso Legal:** O CreaTV é um cliente não oficial e não possui qualquer vínculo, patrocínio, aprovação ou associação oficial com Twitch, Kick, TikTok, YouTube ou Google.
