@@ -1,6 +1,6 @@
 # 📺 CreaTV
 
-**CreaTV** est un client non officiel pour plateformes de *streaming* conçu spécifiquement pour les appareils sous **Android 4.1 à Android 10**. Il permet un accès léger et optimisé aux diffusions en direct.
+**CreaTV** est un client non officiel pour plateformes de *streaming* conçu spécifiquement pour les appareils sous **Android 2.3 à Android 10**. Il permet un accès léger et optimisé aux diffusions en direct.
 
 ---
 
@@ -17,7 +17,7 @@ CreaTV prend en charge les plateformes de streaming les plus populaires :
 
 ## ⚙️ Configuration Requise
 
-- **Système d'exploitation :** D'Android 4.1 (Jelly Bean) à Android 10 (Quince Tart).
+- **Système d'exploitation :** D'Android 2.3 (Gingerbread) à Android 10 (Quince Tart).
 - **Lecteur Vidéo Externe :** Il est **indispensable** de disposer d'un lecteur vidéo installé sur l'appareil pour la lecture des flux.
 
 ---
@@ -25,7 +25,10 @@ CreaTV prend en charge les plateformes de streaming les plus populaires :
 ## 🧪 Tests et Lecteurs Recommandés
 
 - ❌ **Google Photos :** Risque d'erreurs ou de problèmes d'incompatibilité lors de la lecture sur d'anciennes versions d'Android.
-- ✅ **VLC Player (Recommandé) :** Il est fortement recommandé d'utiliser **VLC Player**, car il offre une meilleure stabilité, une compatibilité optimale avec les flux réseau et des fonctionnalités avancées comme le Picture-in-Picture (PiP).
+- ✅ **VLC Player (Recommandé pour Android 4.0+):** Il est fortement recommandé d'utiliser **VLC Player**, car il offre une plus grande stabilité, une plus grande compatibilité avec les formats réseau et des fonctionnalités avancées telles que Picture-in-Picture (PiP).
+> [!WARNING]
+> Présente des fermetures (crashs) inattendues sur **Android 2.3 à 3.2**
+- ✅ **MX Player (Recommandé pour Android 2.3–3.2):** Il fonctionne correctement et sans échecs dans les versions héritées où VLC génère des problèmes.
 
 ---
 
@@ -47,8 +50,8 @@ Parfois, lors du lancement d'une vidéo YouTube ou d'un flux d'une autre platefo
 - **Cause :** Afin de proposer l'application de manière entièrement gratuite, le serveur backend est hébergé sur la plateforme **Render.com** (offre gratuite). Si l'instance se met en veille en raison d'une inactivité, elle prendra quelques secondes à redémarrer.
 - **Solution :** Si la diffusion échoue au premier essai, **attendez simplement 3 secondes et réessayez**.
 
-### 2. Performances sur les Anciennes Versions d'Android (Android 4.1 - 4.4)
-- Sur les versions Android 4.1 à 4.4 (Jelly Bean / KitKat), des **ralentissements (lag) ou des bugs** peuvent survenir lors de la lecture sur YouTube Live. Cela est dû à l'API iframe de YouTube qui n'est pas optimisée pour la version obsolète du Webview de ces systèmes.
+### 2. Performances sur les Anciennes Versions d'Android (Android 2.3 - 4.4)
+- Sur les versions Android 2.3 à 4.4 (Gingerbread / KitKat), des **ralentissements (lag) ou des bugs** peuvent survenir lors de la lecture sur YouTube Live. Cela est dû à l'API iframe de YouTube qui n'est pas optimisée pour la version obsolète du Webview de ces systèmes.
 
 ---
 ## 🎨 Crédits
