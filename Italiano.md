@@ -1,6 +1,6 @@
 # 📺 CreaTV
 
-**CreaTV** è un client non ufficiale per piattaforme di *streaming* progettato specificamente per dispositivi **Android 4.1 a Android 10**. Consente un accesso leggero e ottimizzato ai contenuti in diretta.
+**CreaTV** è un client non ufficiale per piattaforme di *streaming* progettato specificamente per dispositivi **Android 2.3 a Android 10**. Consente un accesso leggero e ottimizzato ai contenuti in diretta.
 
 ---
 
@@ -17,7 +17,7 @@ CreaTV supporta le piattaforme di streaming più popolari:
 
 ## ⚙️ Requisiti di Sistema
 
-- **Sistema Operativo:** Da Android 4.1 (Jelly Bean) a Android 10 (Quince Tart).
+- **Sistema Operativo:** Da Android 2.3 (Gingerbread) a Android 10 (Quince Tart).
 - **Lettore Video Esterno:** È **indispensabile** disporre di un lettore video installato sul dispositivo per riprodurre gli stream.
 
 ---
@@ -25,7 +25,10 @@ CreaTV supporta le piattaforme di streaming più popolari:
 ## 🧪 Test e Lettori Consigliati
 
 - ❌ **Google Foto:** È probabile che presenti errori o problemi di incompatibilità durante la riproduzione su versioni datate di Android.
-- ✅ **VLC Player (Consigliato):** Si raccomanda vivamente l'uso di **VLC Player** per una maggiore stabilità, supporto per i flussi di rete e funzionalità avanzate come il Picture-in-Picture (PiP).
+- ✅ **VLC Player (Consigliato per Android 4.0+):** Si consiglia vivamente di utilizzare **VLC Player**, in quanto offre maggiore stabilità, compatibilità con i formati di rete e funzionalità avanzate come Picture-in-Picture (PiP).
+> [!WARNING]
+> Presenta chiusure impreviste (crash) su **Android da 2.3 a 3.2**
+- ✅ **MX Player (Consigliato per Android 2.3–3.2):** Funziona correttamente e senza errori nelle versioni legacy in cui VLC genera problemi.
 
 ---
 
@@ -47,8 +50,8 @@ A volte, all'avvio di un video di YouTube o di uno stream di altre piattaforme, 
 - **Causa:** Per offrire l'app in modo completamente gratuito, il servizio backend è ospitato sulla piattaforma **Render.com** (piano gratuito). Se l'istanza va in sospensione per inattività, impiegherà alcuni secondi a riattivarsi.
 - **Soluzione:** Se lo stream fallisce al primo tentativo, **attendi semplicemente 3 secondi e riprova**.
 
-### 2. Prestazioni su Versioni Datate di Android (Android 4.1 - 4.4)
-- Sulle versioni di Android da 4.1 a 4.4 (Jelly Bean / KitKat), si potrebbero riscontrare **lag o bug** con YouTube Live. Ciò è dovuto alla `iframe API` non ottimizzata per le versioni obsolete della WebView di sistema.
+### 2. Prestazioni su Versioni Datate di Android (Android 2.3 - 4.4)
+- Sulle versioni di Android da 2.3 a 4.4 (Gingerbread / KitKat), si potrebbero riscontrare **lag o bug** con YouTube Live. Ciò è dovuto alla `iframe API` non ottimizzata per le versioni obsolete della WebView di sistema.
 
 ---
 
