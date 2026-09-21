@@ -1,6 +1,6 @@
 # 📺 CreaTV
 
-**CreaTV** is an unofficial streaming platform client specifically designed for **Android 4.1 to Android 10** devices. It allows lightweight and optimized access to live streaming content.
+**CreaTV** is an unofficial streaming platform client specifically designed for **Android 2.3 to Android 10** devices. It allows lightweight and optimized access to live streaming content.
 
 ---
 
@@ -17,7 +17,7 @@ CreaTV supports the most popular streaming platforms:
 
 ## ⚙️ System Requirements
 
-- **Operating System:** Android 4.1 (Jelly Bean) up to Android 10 (Quince Tart).
+- **Operating System:** Android 2.3 (Gingerbread) up to Android 10 (Quince Tart).
 - **External Video Player:** An external video player installed on the device is **required** to play streams.
 
 ---
@@ -25,7 +25,10 @@ CreaTV supports the most popular streaming platforms:
 ## 🧪 Testing & Player Recommendations
 
 - ❌ **Google Photos:** Likely to fail or experience incompatibility issues when attempting to stream on older Android versions.
-- ✅ **VLC Player (Recommended):** We strongly recommend using **VLC Player** for better stability, network stream compatibility, and advanced features such as Picture-in-Picture (PiP).
+- ✅ **VLC Player (Recommended for Android 4.0+):** It is strongly recommended to use **VLC Player**, as it offers greater stability, compatibility with network formats and advanced features such as Picture-in-Picture (PiP).
+> [!WARNING]
+> Presents unexpected closures (crashes) on **Android 2.3 to 3.2**
+- ✅ **MX Player (Recommended for Android 2.3–3.2):** It works correctly and without failures in legacy versions where VLC generates problems.
 
 ---
 
@@ -47,8 +50,8 @@ Occasionally, launching a non-YouTube stream or loading the YouTube Player may t
 - **Cause:** To keep the app completely free, the backend server is hosted on **Render.com** (free tier). If the instance goes idle, it takes a few seconds to spin back up.
 - **Solution:** If a stream fails on the first attempt, **simply try again after 3 seconds**.
 
-### 2. Performance on Older Android Versions (Android 4.1 - 4.4)
-- Devices running Android 4.1 to 4.4 (Jelly Bean / KitKat) may experience **lag or bugs** on YouTube Live streams. This is caused by the unoptimized iframe API performance on legacy system WebViews.
+### 2. Performance on Older Android Versions (Android 2.3 - 4.4)
+- Devices running Android 2.3 to 4.4 (Gingerbread / KitKat) may experience **lag or bugs** on YouTube Live streams. This is caused by the unoptimized iframe API performance on legacy system WebViews.
 
 ---
 
